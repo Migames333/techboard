@@ -1,0 +1,127 @@
+
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo desktop */
+
+body{
+    background-color:#0E1014;
+    color: #FFFFFF;
+}
+
+.logo{
+    margin: 75px 0px 0px 360px;
+}
+a .luz{
+    position: absolute;
+    top: 75px;
+    right: 360px;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px;
+
+}
+
+h1 span{
+    color: #9747FF;
+}
+
+h1{
+    font-family: Unbounded, sans-serif;
+    font-size: 64px;
+    font-weight: bold;
+    text-align: center;
+    margin: 60px auto 24px; 
+}
+
+p{
+    font-family: Poppins, sans-serif;
+    max-width: 900px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.link{
+    background-color: #9747FF;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: Poppins, sans-serif;
+    font-size:  24px;
+    margin: 40px auto;
+}
+
+.link:hover{
+    background-color: #8233E8;
+}
+
+section img{
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0px auto;
+}
+
+@media(max-width:768px){
+
+    section{
+        width: 768px;
+        height: 1102px;
+    }
+    .logo{
+        margin: 65px 0 0 60px;
+    }
+    a .luz{
+        top: 65px;
+        right: 60px;
+    }
+
+    p{
+        max-width: 648px;
+    }
+
+}
+
+@media(max-width:375px){
+
+    section{
+        width: 375px;
+        height: 840px;
+        padding: 0;
+    }
+    .logo{
+        margin: 32px 0 0 16px;
+    }
+    a .luz{
+        top: 32px;
+        right: 16px;
+    }
+
+
+    h1{
+        font-size: 40px;
+    }
+
+    p{
+        max-width: 340px;
+        font-size: 20px;
+    }
+    a{
+        font-size: 20px;
+    }
+
+    section img{
+        width: 341px;
+        height: 230px;
+    }
+}
